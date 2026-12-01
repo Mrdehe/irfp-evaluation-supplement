@@ -1,0 +1,23 @@
+cff-version: "1.2.0"
+message: "If you use this evaluation supplement, please cite it using the metadata below."
+type: dataset
+title: "IRFP Evaluation Supplement"
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: "Zhao"
+    given-names: "Dehe"
+  - family-names: "Nong"
+    given-names: "Banglong"
+  - family-names: "Tiliwalidi"
+    given-names: "Kalibinuer"
+  - family-names: "Wang"
+    given-names: "Qian"
+  - family-names: "Chai"
+    given-names: "Yahui"
+  - family-names: "Gao"
+    given-names: "Zengwei"
+  - family-names: "Lu"
+    given-names: "Dingyi"
+  - family-names: "Hu"
+    given-names: "Chengyin"

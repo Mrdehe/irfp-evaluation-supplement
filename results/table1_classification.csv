@@ -1,0 +1,8 @@
+method,openai_clip_pct,openclip_pct,metaclip_pct,eva_clip_pct,macro_average_pct
+Clean,68.00,63.67,64.00,67.33,65.75
+Matched Fog,25.00,27.23,21.88,19.80,23.48
+Unified Patch,36.76,40.31,13.54,21.29,27.98
+TOUAP,46.57,50.26,41.15,53.47,47.86
+Random Search,54.41,52.88,48.44,47.03,50.69
+Adapted AdvHaze,53.43,54.45,48.44,47.52,50.96
+IRFP,79.41,75.39,70.31,65.84,72.74

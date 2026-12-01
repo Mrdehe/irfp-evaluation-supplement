@@ -1,0 +1,7 @@
+method,metric,count,denominator
+Clean,accuracy,203,300
+Matched Fog,asr,58,203
+TOUAP,asr,92,203
+Random Search,asr,100,203
+Adapted AdvHaze,asr,102,203
+IRFP,asr,141,203

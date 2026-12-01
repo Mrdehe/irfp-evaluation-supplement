@@ -1,0 +1,4 @@
+estimate_name,unit,point_estimate,lower_95,upper_95,resampling_unit,n_units
+Captioning score drop,points on 0-100 scale,17.83,16.42,19.24,paired image,300
+Semantic VQA accuracy drop,percentage points,24.28,21.65,26.91,paired image,300
+DSERT-RoLL pooled ASR,percent,69.46,67.18,71.56,sequence,30

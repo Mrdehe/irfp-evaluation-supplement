@@ -1,0 +1,36 @@
+{
+  "paper_title": "Physics-Guided Fog Attacks on Infrared Vision-Language Models",
+  "supplement_version": "1.0.0",
+  "paper_sha256": "3c9950af6c707a90b77409a5d187cac38a6248d105373e08585c33834e727b38",
+  "artifact_scope": "Numerical audit of reported aggregates and replot of Figure 3 values",
+  "data_provenance": {
+    "Tables I-IV": "Reported results from Tables I-IV of the accompanying manuscript",
+    "Figure 3": "Author-supplied vector figure and associated source data CSV. Metric values match Figure 3.",
+    "DSERT-RoLL pooled counts and additional results": "Reported aggregates from the evaluation records summarized in the manuscript",
+    "Intervals": "Reported bootstrap estimates from the manuscript",
+    "Evaluation protocol and geometry notes": "Manuscript Sections III-IV and supporting experimental protocol records",
+    "DSERT-RoLL ray endpoint height": "Computed from the DSERT-RoLL crop geometry and adjusted camera intrinsics"
+  },
+  "files": {
+    ".gitattributes": "d1ef20f195a99460119b325e2daad9a39accd1bdbf6d6c4c7accea3f8c928102",
+    ".gitignore": "1d8d2e528f590165b4846c70eeb0388cc93119d2147937e4888da84f06c4d9f4",
+    "CITATION.bib": "fd3d3baf75e617f4d71361825d7286e413d923f9613e81b17055d8d57ec9285d",
+    "CITATION.cff": "5af113cff124341963c9662599bb86e1fbceead64d5d1535a16a3c6a91351475",
+    "LICENSE": "af3c74fd80f0f7ac70775eebfc54e11b6c2ad4ae0e673115d035241e6c5bb778",
+    "README.md": "7077eefd297e0205e2e3674691cc7499275b4b185739fe2e021723db658f9870",
+    "analysis/check_results.py": "2411c2a1e32390e3a8746ba6991e8b6467d24bd6269d9ff082f39572fa172fbb",
+    "analysis/replot_fidelity.py": "d8f49284ae2e1080b216500a0a460d058677f9b4bf63178eda8272301852871b",
+    "docs/additional_results.md": "f5a7df01c1e9260a7add383ed76e03152253a4be1e147e36b01d8469972653a9",
+    "docs/evaluation_protocol.md": "e38b4046b4ae17048ec92ce11b1b479feadecb52927ffda3c30f539676fa911e",
+    "docs/geometry_notes.md": "e97e7aed180a11459005d5d694f9676394dc67fbca5cb7883c8954a9eec01f8e",
+    "requirements-plot.txt": "bc3f21daf6a071a56dffc1e39af3f8be67fa18a2eb210083c6200355e645df11",
+    "results/dsert_roll_pooled_counts.csv": "747806af7012b15515696f851db7359494443380676aa6d6eeb2de2130eff046",
+    "results/fig3_fidelity.csv": "caf183fc7e228eacd3fdec88da1980d0dab50f3adf76cfac9bf80c5aba27f884",
+    "results/reported_intervals.csv": "16e0f4e8c3e88fa8f67477320ded34836435a6b12adbd37ca066265937bf3a02",
+    "results/table1_classification.csv": "197267cec7c6a2491389dbb44904f107cbb7231194ca5588369ae5108e530ea9",
+    "results/table2_captioning.csv": "78be26acebf0e5712f27cfb12a4e88a66498a5e643ba017f5d2ba88d11f84765",
+    "results/table3_vqa_semantic.csv": "9777472c0c0a2d64af7b9650f943adcab1b3593328b6beabad69f13846c6741f",
+    "results/table3_vqa_strict.csv": "ebb94cef6e6761c49bec47c7b0a8bb9bc96eaaf2f91853e15c3a2c3c821dd7a1",
+    "results/table4_ablation.csv": "9212b828c3b3ea650d7d4da2e43915fa8a5ec6737c2a1c530a4a93e4787aa564"
+  }
+}

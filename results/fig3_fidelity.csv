@@ -1,0 +1,8 @@
+method,ssim_mean,lpips_mean,ssim_sample_sd,n_images,display_role
+Clean,1.0000,0.0000,,191,caption_reference
+Matched Fog,0.8928,0.2145,0.0142,191,plotted_attack
+Unified Patch,0.9142,0.1684,,191,plotted_attack
+TOUAP,0.9086,0.1752,,191,plotted_attack
+Random Search,0.8846,0.2231,0.0189,191,plotted_attack
+AdvHaze,0.8312,0.2486,0.0234,191,plotted_attack
+IRFP,0.8935,0.2114,0.0156,191,plotted_attack

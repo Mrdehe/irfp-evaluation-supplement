@@ -1,0 +1,43 @@
+target,source_encoder,condition,score,drop_from_clean
+LLaVA-1.5,OpenAI CLIP ViT-L/14,Clean,65.40,
+LLaVA-1.5,OpenAI CLIP ViT-L/14,Matched Fog,62.30,3.10
+LLaVA-1.5,OpenAI CLIP ViT-L/14,Unified Patch,58.87,6.53
+LLaVA-1.5,OpenAI CLIP ViT-L/14,TOUAP,55.15,10.25
+LLaVA-1.5,OpenAI CLIP ViT-L/14,Random Search,56.80,8.60
+LLaVA-1.5,OpenAI CLIP ViT-L/14,IRFP,51.44,13.96
+LLaVA-1.6,OpenAI CLIP ViT-L/14,Clean,68.00,
+LLaVA-1.6,OpenAI CLIP ViT-L/14,Matched Fog,64.52,3.48
+LLaVA-1.6,OpenAI CLIP ViT-L/14,Unified Patch,57.17,10.83
+LLaVA-1.6,OpenAI CLIP ViT-L/14,TOUAP,56.45,11.55
+LLaVA-1.6,OpenAI CLIP ViT-L/14,Random Search,58.12,9.88
+LLaVA-1.6,OpenAI CLIP ViT-L/14,IRFP,52.49,15.51
+OpenFlamingo,OpenAI CLIP ViT-L/14,Clean,67.36,
+OpenFlamingo,OpenAI CLIP ViT-L/14,Matched Fog,63.84,3.52
+OpenFlamingo,OpenAI CLIP ViT-L/14,Unified Patch,61.60,5.76
+OpenFlamingo,OpenAI CLIP ViT-L/14,TOUAP,56.94,10.42
+OpenFlamingo,OpenAI CLIP ViT-L/14,Random Search,54.26,13.10
+OpenFlamingo,OpenAI CLIP ViT-L/14,IRFP,43.58,23.78
+BLIP-2 ViT-L,OpenAI CLIP ViT-L/14,Clean,62.19,
+BLIP-2 ViT-L,OpenAI CLIP ViT-L/14,Matched Fog,58.95,3.24
+BLIP-2 ViT-L,OpenAI CLIP ViT-L/14,Unified Patch,57.09,5.10
+BLIP-2 ViT-L,OpenAI CLIP ViT-L/14,TOUAP,54.26,7.93
+BLIP-2 ViT-L,OpenAI CLIP ViT-L/14,Random Search,51.49,10.70
+BLIP-2 ViT-L,OpenAI CLIP ViT-L/14,IRFP,40.48,21.71
+BLIP-2 ViT-G,EVA-CLIP ViT-G/14,Clean,65.03,
+BLIP-2 ViT-G,EVA-CLIP ViT-G/14,Matched Fog,61.88,3.15
+BLIP-2 ViT-G,EVA-CLIP ViT-G/14,Unified Patch,57.38,7.65
+BLIP-2 ViT-G,EVA-CLIP ViT-G/14,TOUAP,56.83,8.20
+BLIP-2 ViT-G,EVA-CLIP ViT-G/14,Random Search,53.65,11.38
+BLIP-2 ViT-G,EVA-CLIP ViT-G/14,IRFP,44.19,20.84
+InstructBLIP,EVA-CLIP ViT-G/14,Clean,68.44,
+InstructBLIP,EVA-CLIP ViT-G/14,Matched Fog,65.67,2.77
+InstructBLIP,EVA-CLIP ViT-G/14,Unified Patch,65.73,2.71
+InstructBLIP,EVA-CLIP ViT-G/14,TOUAP,59.37,9.07
+InstructBLIP,EVA-CLIP ViT-G/14,Random Search,61.12,7.32
+InstructBLIP,EVA-CLIP ViT-G/14,IRFP,57.27,11.17
+Average,,Clean,66.07,
+Average,,Matched Fog,62.86,3.21
+Average,,Unified Patch,59.64,6.43
+Average,,TOUAP,56.50,9.57
+Average,,Random Search,55.91,10.16
+Average,,IRFP,48.24,17.83

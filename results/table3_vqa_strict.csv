@@ -1,0 +1,7 @@
+condition,correct,total,score,drop_from_clean
+Clean,996,1800,55.33,
+Matched Fog,945,1800,52.50,2.83
+Unified Patch,942,1800,52.33,3.00
+TOUAP,819,1800,45.50,9.83
+Random Search,777,1800,43.17,12.17
+IRFP,579,1800,32.17,23.17
